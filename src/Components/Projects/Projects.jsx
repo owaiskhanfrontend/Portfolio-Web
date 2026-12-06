@@ -50,7 +50,7 @@ function Projects() {
       setScrollProgress(progress);
     };
 
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
@@ -215,12 +215,13 @@ function Projects() {
             />
           </div>
 
-          <div className="w-full flex flex-col relative mt-12 space-y-12">
+          <div className="w-full flex flex-col relative mt-12 space-y-8 md:space-y-12">
             {projectsList.map((project, index) => (
               <StickyProjectCard
                 key={project.id}
                 project={project}
                 index={index}
+                isMobile={isMobile}
                 hoveredTechIndex={hoveredTechIndex}
                 setHoveredTechIndex={setHoveredTechIndex}
               />

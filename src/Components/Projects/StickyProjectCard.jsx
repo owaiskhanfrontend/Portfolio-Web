@@ -3,19 +3,22 @@ import githublender from "../../assets/skill assets/githublender.webp";
 function StickyProjectCard({
   project,
   index,
+  isMobile = false,
   hoveredTechIndex,
   setHoveredTechIndex,
 }) {
   const isEven = index % 2 === 1;
 
   const stickyOffsets = [
-    "top-16 md:top-20",
-    "top-20 md:top-26",
-    "top-24 md:top-32",
-    "top-28 md:top-38",
+    "md:top-20",
+    "md:top-26",
+    "md:top-32",
+    "md:top-38",
   ];
 
-  const cardStickyClass = stickyOffsets[index] || "top-24 md:top-32";
+  const cardStickyClass = isMobile
+    ? "relative"
+    : `md:sticky ${stickyOffsets[index] || "md:top-32"}`;
 
   const imageContent = (
     <div className="relative border border-white/10 rounded-2xl overflow-hidden shadow-2xl w-full bg-black">
@@ -35,11 +38,13 @@ function StickyProjectCard({
 
   return (
     <div
-      className={`sticky ${cardStickyClass} w-full`}
-      style={{ zIndex: index + 1 }}
+      className={`${cardStickyClass} w-full`}
+      style={isMobile ? undefined : { zIndex: index + 1 }}
     >
       <div
-        className={`w-full bg-[#0a0a0a] backdrop-blur-2xl border border-white/15 rounded-3xl p-6 md:p-12 shadow-[0_-30px_60px_rgba(0,0,0,0.95)] flex flex-col xl:flex-row items-center justify-between gap-8 xl:gap-12 ${
+        className={`w-full bg-[#0a0a0a] ${
+          isMobile ? "" : "md:backdrop-blur-2xl md:shadow-[0_-30px_60px_rgba(0,0,0,0.95)]"
+        } border border-white/15 rounded-3xl p-6 md:p-12 flex flex-col xl:flex-row items-center justify-between gap-8 xl:gap-12 ${
           isEven ? "xl:flex-row-reverse" : ""
         }`}
       >
@@ -51,7 +56,11 @@ function StickyProjectCard({
             {project.title}
           </h3>
 
-          <div className="bg-purple-400/10 border border-white/8 rounded-2xl backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.37)] p-6 md:p-8 flex flex-col gap-4">
+          <div
+            className={`bg-purple-400/10 border border-white/8 rounded-2xl ${
+              isMobile ? "" : "md:backdrop-blur-xl"
+            } shadow-[0_8px_32px_rgba(0,0,0,0.37)] p-6 md:p-8 flex flex-col gap-4`}
+          >
             <div className="flex flex-col gap-3">
               <div className="font-poppins text-display-4 text-white font-medium">
                 Tech Stack Used
