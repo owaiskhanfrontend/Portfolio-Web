@@ -1,20 +1,103 @@
-# Creative 3D Portfolio & IDE Interface
+# Creative Frontend Portfolio
 
-A high-performance personal portfolio built to showcase production-grade frontend applications, featuring an interactive 3D "IDE" HUD architecture. Currently developing and applying from Karachi, Pakistan.
+Creative portfolio built to showcase my projects—including **Moon E-Commerce** and **Weather Dashboard**—and front-end development skills through React, Tailwind CSS v4, interactive UI motion, custom Blender 3D visuals, and HUD hero interface.
 
-- **YouTube Channel:** [@OwaisKhanFrontEnd-dev](https://www.youtube.com/@OwaisKhanFrontEnd-dev)
-- **LinkedIn:** [Profile](https://www.linkedin.com/in/owais-khan-ab3ab2436/?isSelfProfile=true)
+## Project Links
 
-## 🚀 Featured Projects
-- **Moon E-Commerce:** Full-featured React 19 application utilizing Tailwind CSS, Context API state management, DummyJSON API, and custom Blender 3D assets. 
-  - [Live Demo](https://owaiskhan-moon-e-commerce.netlify.app/) | [🎨 Figma Design](https://www.figma.com/design/OA5JQHlCktJlOEFDCD6mou/Moon-Ceramic---Furniture-Store-ECommerce-Website-Shop)
+* **YouTube Channel:** [@OwaisKhanFrontEnd-dev](https://www.youtube.com/@OwaisKhanFrontEnd-dev)
+* **LinkedIn:** [Owais Khan](https://www.linkedin.com/in/owais-khan-ab3ab2436/)
+* **Moon E-Commerce:** [Live Demo](https://owaiskhan-moon-e-commerce.netlify.app/)
+* **Weather App:** [Live Demo](https://owaiskhan-weather-dashboard.netlify.app/)
 
-- **Weather Dashboard:** Zero-framework responsive weather dashboard built with vanilla JavaScript ES6 modules, Open-Meteo API, and browser Geolocation API. 
-  - [Live Demo](https://owaiskhan-weather-dashboard.netlify.app/) | [🎨 Figma Design](https://www.figma.com/design/jPmWHmeF2DlfbylbU4t7lr/Weather-Dashboard--Community-?node-id=0-1&t=Ck2iutJ4m5ci29hE-0)
+## Tech
 
-## 🛠️ Tech Stack
-- **Frontend Architecture:** React 19, JavaScript (ES6+), Tailwind CSS v4
-- **Design & 3D Assets:** Figma-to-code implementation, Blender (Custom 3D modeling)
+React, Tailwind CSS v4, Framer Motion, JavaScript (ES6+), Blender 3D, Figma-to-Code
 
-## 🎯 About
-Built with a hybrid architecture—baking high-quality 3D assets for visual depth while keeping text and UI elements as responsive React components for maximum performance and accessibility.
+## Features
+
+* HUD hero interface with custom 3D and isometric visual layers
+* Smooth section navigation (`Home`, `About`, `Skill`, `Projects`, `Lessons`, `Contact`)
+* Responsive layouts across desktop, tablet, and mobile viewports
+* Interactive skills showcase covering React, Tailwind CSS v4, Blender 3D pipelines, Framer Motion, and Figma-to-Code
+* Sticky project cards highlighting Moon E-Commerce and Weather Dashboard
+* Lessons Learned overview documenting real frontend and workflow takeaways
+* Optimized WebP/PNG assets compressed to ~1.55 MB across 27 files
+
+## Project Structure
+
+```text
+src/
+├── assets/
+│   ├── about assets/
+│   ├── contact assets/
+│   ├── Home assets/
+│   ├── Projects assets/
+│   └── skill assets/
+│
+├── Components/
+│   ├── About/
+│   │   └── About.jsx
+│   │
+│   ├── Contact/
+│   │   └── Contact.jsx
+│   │
+│   ├── Home/
+│   │   ├── Hero.jsx
+│   │   └── Home.jsx
+│   │
+│   ├── Lesson/
+│   │   ├── Lessons.jsx
+│   │   └── LessonsOverview.jsx
+│   │
+│   ├── Projects/
+│   │   ├── Projects.jsx
+│   │   └── StickyProjectCard.jsx
+│   │
+│   ├── Share/
+│   │   ├── Footer.jsx
+│   │   └── Navbar.jsx
+│   │
+│   └── Skill/
+│       └── Skill.jsx
+│
+├── App.jsx
+├── index.css
+└── main.jsx
+```
+
+## Folder Overview
+
+**assets/**
+
+Contains all optimized visual assets organized by section across the portfolio (~1.55 MB total across 27 files).
+
+about assets/ — About section icons
+
+contact assets/ — Contact section visuals
+
+Home assets/ — Hero background, HUD, and isometric layers
+
+Projects assets/ — Project showcase visuals
+
+skill assets/ — Skill icons and 3D assets
+
+**Home/**
+Contains the homepage composition and hero section featuring the HUD and visual layers.
+
+**About/**
+Contains the About Me section about my background and frontend progression.
+
+**Skill/**
+Contains the Skills section showcasing my core tools and workflows.
+
+**Projects/**
+Contains the Projects section and sticky cards for the projects I built.
+
+**Lesson/**
+Contains the Lessons Learned section and overview of what I learned.
+
+**Contact/**
+Contains the Contact section for reaching me and connecting across links.
+
+**Share/**
+Contains shared layout components across the site, including Navbar.jsx and Footer.jsx.
